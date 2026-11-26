@@ -1,0 +1,18 @@
+{
+  "id": "paseo-loader",
+  "name": "Paseo Loader",
+  "description": "Replaces Paseo's turn working dot loader with a spinning symbol, cycling status words, and pulsing dots.",
+  "translations": {
+    "zh-CN": {
+      "name": "Paseo 加载动画",
+      "description": "将 Paseo 回复生成时的默认点阵替换为旋转符号、轮播状态词与脉冲三点，支持自定义词库与主题配色。"
+    }
+  },
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/preview.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.17.4"
+  }
+}
