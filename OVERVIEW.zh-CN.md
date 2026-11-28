@@ -6,7 +6,7 @@
 
 ## 配置要求
 
-需要 Paseo 0.17.4 或更高版本，无需账号、API Key 或外部工具。启用后，可前往「设置 > Paseo 加载动画」（或在命令面板中搜索 Paseo Loader Settings）实时调整配置并立即生效，无需重启 Paseo。
+需要 Paseo 0.17.4 或更高版本，无需账号、API Key 或外部工具。启用后，可前往「设置 > Paseo Loader」（或在命令面板中搜索 Paseo Loader Settings）实时调整配置并立即生效，无需重启 Paseo。
 
 ## 功能与设置
 

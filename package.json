@@ -1,6 +1,6 @@
 {
   "name": "paseo-loader",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Replaces Paseo's turn working dot loader with a spinning symbol, cycling status words, and pulsing dots.",
   "license": "MIT",
   "repository": {

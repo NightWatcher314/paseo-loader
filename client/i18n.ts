@@ -65,11 +65,11 @@ export const messages = defineTranslations({
     },
     "zh-CN": {
       settings: {
-        title: "Paseo 加载动画",
+        title: "Paseo Loader",
         loading: "正在读取设置…",
       },
       command: {
-        openSettings: "Paseo 加载动画设置",
+        openSettings: "Paseo Loader 设置",
       },
       preview: {
         enabled: "实时预览（已启用）",
@@ -82,7 +82,7 @@ export const messages = defineTranslations({
         nativeControls: "Paseo 原生元素",
       },
       field: {
-        enabledLabel: "启用 Paseo 加载动画",
+        enabledLabel: "启用 Paseo Loader",
         enabledHint:
           "在 Paseo 桌面端与 Web 端替换回复生成时的 2×3 点阵，并自动屏蔽同槽位的第三方加载覆盖层。",
         wordModeLabel: "动词模式",
