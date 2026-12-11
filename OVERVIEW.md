@@ -20,3 +20,13 @@ Requires Paseo 0.17.4 or later. No accounts, API keys, or external tools are nee
 ## Data access and limits
 
 Paseo Loader makes no network requests and collects no telemetry. It stores only its own display preferences on the Paseo daemon host and synchronizes them to connected clients through a plugin subscription. The custom loader applies to Paseo desktop and web clients where the browser DOM is available; native iOS and Android apps continue to show Paseo's built-in loader.
+
+## More Paseo plugins
+
+Companion plugins from the same author that pair well with Paseo Loader:
+
+- **[Tree Sidebar](https://github.com/NightWatcher314/paseo-tree-sidebar)** — Agent tree sidebar that nests sub-agents, background tasks, and linked git worktrees under their parent session, with inline search, filtering, pins, and folding.
+- **[Custom Title](https://github.com/NightWatcher314/paseo-custom-title)** — Customize global workspace title prompts across all workspaces (including non-Git directories), reusing Paseo's Metadata Generation model.
+- **[Reply Quote](https://github.com/NightWatcher314/paseo-reply-quote)** — Quote any part of an agent's reply into the composer, with a selection bar on desktop/web and a quote sheet with turn outline on iOS and Android.
+- **[Live Browser](https://github.com/NightWatcher314/paseo-live-browser)** — Shared live Chromium browser on the daemon host that agents drive while you watch and take over from desktop or phone.
+- **[Usage Bridge](https://github.com/NightWatcher314/paseo-usage-bridge)** — Bridge any executable script into Paseo Usage to track quotas, rolling windows, and balances from relays or custom APIs.

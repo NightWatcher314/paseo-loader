@@ -20,3 +20,13 @@
 ## 数据访问与限制
 
 本插件不发起任何网络请求，不收集任何遥测数据，仅在 Paseo daemon 宿主机本地持久化自身显示偏好，并通过插件订阅实时同步至已连接客户端。动画替换仅适用于存在浏览器 DOM 的 Paseo 桌面端与 Web 端，iOS 与 Android 原生客户端仍保持 Paseo 内置加载动画。
+
+## 更多 Paseo 插件
+
+同作者的其他 Paseo 插件，可与 Paseo Loader 搭配使用：
+
+- **[Tree Sidebar](https://github.com/NightWatcher314/paseo-tree-sidebar)** — 多代理树形侧边栏，将子代理、后台任务和跨 worktree 会话按血缘嵌套展示，支持内联搜索筛选、置顶与折叠。
+- **[Custom Title](https://github.com/NightWatcher314/paseo-custom-title)** — 跨所有工作区（含非 Git 目录）自定义全局标题生成提示词，复用 Paseo 元数据生成模型。
+- **[Reply Quote](https://github.com/NightWatcher314/paseo-reply-quote)** — 在桌面端/Web 端通过划词条、在 iOS/Android 通过引用弹层与对话大纲，引用任意一段 Agent 回复到输入框。
+- **[Live Browser](https://github.com/NightWatcher314/paseo-live-browser)** — 宿主机共享实时 Chromium 浏览器，Agent 自动操作的同时你可以在桌面或手机实时观看并随时接管。
+- **[Usage Bridge](https://github.com/NightWatcher314/paseo-usage-bridge)** — 将任意可执行脚本接入 Paseo 用量面板，统一监控中转站、第三方服务商或自定义 API 的配额、窗口与余额。
